@@ -60,7 +60,7 @@ function renderProjects() {
     if (p.kind === "teardown") {
       const f = p.finding;
       card.innerHTML = projectHead(p, i) + `
-        <div class="constraint"><span class="lab">SELF-DIRECTED ▸</span><span>${p.brief}</span></div>
+        <div class="constraint"><span class="lab">BRIEF ▸</span><span>${p.brief}</span></div>
         <div class="finding">
           <div class="lab"><span class="box">✓</span> FINDING · what I took away</div>
           <h3>${f.headline}</h3>

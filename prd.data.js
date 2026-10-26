@@ -1,6 +1,6 @@
 // prd.data.js — content model for the PRD portfolio.
-// Decision logs are REAL forks Snigdha faced. Triage Queue is a self-directed teardown
-// (kind: "teardown"), not a competition fork. Draft copy marked TODO(snigdha) to confirm.
+// Decision logs are REAL forks Snigdha faced. Triage Queue was built for Cloudflare's product manager
+// assignment (kind: "teardown": a build plus platform write-up), not a competition fork. Draft copy marked TODO(snigdha) to confirm.
 
 export const COPY = {
   title: ["Snigdha builds", "products that <u>think</u>."],
@@ -183,17 +183,19 @@ export const PROJECTS = [
     id: "triage-queue",
     name: "Triage Queue",
     date: "Feb 2026",
-    sub: "AI ticket triage · Cloudflare Workers AI · Llama 3.1",
-    tags: ["Cloudflare", "Self-directed", "LLM pipeline", "UX teardown"],
+    sub: "AI feedback triage · Cloudflare Workers AI · Llama 3.1",
+    tags: ["Cloudflare", "PM assignment", "LLM pipeline", "UX teardown"],
     kind: "teardown",
     built:
-      "How it's built: an async LLM pipeline on Cloudflare Workers AI + D1 that runs sentiment analysis, severity " +
-      "scoring, and business-risk classification on ingested tickets, with prompt engineering to make Llama 3.1 " +
-      "emit reliable structured output — tried across multiple employee interfaces (dashboard, chatbot).",
+      "How it's built: an async LLM pipeline on Cloudflare Workers AI, Workflows and D1 that scores ingested " +
+      "feedback for sentiment, severity (1–5) and business risk (1–5) and combines them into a priority, with " +
+      "prompt engineering to make Llama 3.1 emit reliable structured output. Three tables (feedback, analysis, " +
+      "overrides) back a human-in-the-loop layer: a product manager can approve, reject or rerun any analysis, " +
+      "with a full audit trail. Tried across multiple employee interfaces (dashboard, chatbot).",
     brief:
-      "Self-initiated: build on Cloudflare's own stack to learn the product before joining — and pressure-test its " +
-      "UX. A ticket-triage tool that sorts incoming customer tickets with AI, tested across several employee " +
-      "interfaces to see which one people actually want.",
+      "Built for Cloudflare's product manager assignment, on Cloudflare's own stack: a tool that scores incoming " +
+      "customer feedback with AI and ranks it into a priority queue, tried across several employee interfaces to " +
+      "see which one people actually want, plus three developer-platform friction points, each with a suggested fix.",
     finding: {
       headline: "Use AI with intention.",
       reasoning:
@@ -201,7 +203,7 @@ export const PROJECTS = [
         "how people actually triage, they don't want a conversation; they want the <em>whole queue at a glance with " +
         "what's urgent surfaced</em>. AI earns its place in the sorting and prioritisation, not the interface.",
       badges: [
-        { text: "Self-directed teardown", win: true },
+        { text: "Cloudflare PM assignment", win: true },
         { text: "Cloudflare Workers AI · Llama 3.1" },
         { text: "github.com/snig-17/triage-queue" },
       ],
