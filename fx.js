@@ -6,7 +6,10 @@ function bootLoader() {
   const loader = document.getElementById("loader");
   if (!loader) return;
   const close = () => { loader.classList.add("done"); setTimeout(() => loader.remove(), 550); };
-  if (reduce) { close(); return; }
+  // Show the boot log once per visit, not on every page load.
+  let seen = false;
+  try { seen = sessionStorage.getItem("prdBooted") === "1"; sessionStorage.setItem("prdBooted", "1"); } catch (e) {}
+  if (reduce || seen) { close(); return; }
   const log = loader.querySelector(".bootlog");
   const lines = [
     { t: "> init PRD-2026-STIWARI", d: 250 },

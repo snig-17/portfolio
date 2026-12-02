@@ -1,47 +1,274 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snigdha Tiwari — product manager who builds</title>
-    <meta name="description" content="Snigdha Tiwari — a product manager who builds. Owns the product decisions and ships the code behind them.">
-    
+    <script>document.documentElement.classList.add("js");</script>
+    <!-- BUILD:HEAD -->
+    <title>Snigdha Tiwari · product manager who builds</title>
+    <meta name="description" content="Snigdha Tiwari: UCL Computer Science and Economics, graduating May 2027. Shipped a payroll tool now live in six countries at Cloudflare and consults for Orange Innovation's UX team on AI agents. Open to 2027 graduate product roles.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Snigdha Tiwari · product manager who builds">
+    <meta property="og:description" content="Snigdha Tiwari: UCL Computer Science and Economics, graduating May 2027. Shipped a payroll tool now live in six countries at Cloudflare and consults for Orange Innovation's UX team on AI agents. Open to 2027 graduate product roles.">
+    <meta property="og:url" content="https://snigdhatiwari.me/">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://snigdhatiwari.me/">
+    <!-- /BUILD:HEAD -->
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <!-- CSS File Link -->
     <link rel="stylesheet" href="prd.css">
-
 </head>
 <body>
   <div id="scrollrail" aria-hidden="true"><i></i></div>
   <div id="loader" aria-hidden="true"><div class="boot"><pre class="bootlog"></pre><span class="cursor">▋</span></div></div>
   <div class="topbar">
-    <div><span class="doc-id">PRD-2026-STIWARI</span><span class="dot">·</span><span id="verStamp"></span><span class="dot">·</span>internal draft</div>
-    <button class="toggle" id="themeBtn" aria-label="Toggle colour theme"><span id="themeIcon">◐</span> <span id="themeLbl">theme</span></button>
+    <div><span class="doc-id">PRD-2026-STIWARI</span><span class="dot">·</span><!-- BUILD:VERSION --><span id="verStamp">v2026.12</span><span class="dot">·</span>approved<!-- /BUILD:VERSION --></div>
+    <button class="toggle" id="themeBtn" type="button" aria-label="Toggle colour theme"><span id="themeIcon">◐</span> <span id="themeLbl">theme</span></button>
   </div>
-  <main class="wrap" id="doc">
-    <section class="cover" id="cover"><!-- filled by prd.js: kicker, metaline, title, thesis, status pills --></section>
-    <section class="tldr rise" id="tldr"><span class="lab">TL;DR</span><p id="tldrCopy"></p></section>
-    <section id="problem"><div class="section-label rise"><span class="n">§1</span> Problem</div><p class="thesis" id="problemCopy"></p></section>
-    <section id="goals"><div class="section-label rise"><span class="n">§2</span> Goals &amp; non-goals</div><div class="twocol rise" id="goalsMount"></div></section>
-    <section id="context"><div class="section-label rise"><span class="n">§3</span> Context</div><p class="thesis" id="contextCopy"></p></section>
+  <!-- Content is pre-rendered from prd.data.js by build.mjs. Edit the data file, then run: node build.mjs -->
+  <main class="wrap" id="doc"><!-- BUILD:MAIN -->
+    <section class="cover" id="cover">
+    <div class="kicker rise d1"><b>Product Requirements Doc</b> <span class="dot">/</span> the human, specced</div>
+    <div class="metaline rise d2">
+      <span class="k">owner:</span>&nbsp;<span>Snigdha Tiwari</span>
+      <span class="k">role:</span>&nbsp;<span>product manager who builds</span>
+      <span class="k">base:</span>&nbsp;<span>London</span>
+      <span class="k">updated:</span>&nbsp;<span>Dec 2026</span>
+    </div>
+    <h1 class="title rise d2">Snigdha builds<br>products that <u class="u">think</u>.<span class="draw"></span></h1>
+    <p class="thesis rise d3">Most AI products stall at the demo. The work that matters starts after: deciding what to build, what to cut, and what a model can't be trusted to do. That's the work I want to own, and this page is the evidence, <em>decisions included</em>.</p>
+    <div class="status-row rise d4">
+      <span class="pill hot"><span class="led"></span>Status:&nbsp;<span id="statusVal" class="statusval" data-from="Draft">Open to 2027 graduate product roles</span></span>
+      <span class="pill"><span class="led"></span>Format: living spec</span>
+      <span class="pill"><span class="led"></span>Last review: Dec 2026</span>
+    </div></section>
+    <section class="tldr rise" id="tldr"><span class="lab">TL;DR</span><p id="tldrCopy">UCL Computer Science (major) and Economics (minor), graduating May 2027, predicted First. At Cloudflare I built a payroll tool that is now live in six countries and saves 10 hours a month per region. I'm also a student consultant to Orange Innovation's UX team, on how people will trust AI agents that call, message and act for them. Open to 2027 graduate product roles.</p></section>
+    <section id="problem"><div class="section-label rise"><span class="n">§1</span> Problem</div><p class="thesis">The demo is the easy part. A model that works on the happy path will fail on a queue of real inputs, and the failure is usually invisible until somebody reads the outputs one at a time. So the question I care about is less “what should we build” than “how would we know if this is working”, and most AI products cannot answer that about themselves.</p></section>
+    <section id="goals"><div class="section-label rise"><span class="n">§2</span> Goals &amp; non-goals</div><div class="twocol rise"><div class="speccol pos"><h3>Goals</h3><ul class="speclist pos"><li>Show product <em>judgement</em> under real constraints: the calls, not just the outcomes.</li><li>Start from users: watch the work and map the pain points before deciding what to build.</li><li>Prove delivery: I scope, build and ship, with the release bar set before go-live.</li></ul></div><div class="speccol neg"><h3>Non-goals</h3><ul class="speclist neg"><li>Not a research or PhD-track profile: I optimise for shipped product over publications.</li><li>Not a specialist engineer: I build so I can prototype, test and ship product decisions.</li><li>Not claiming more than I've done: every figure on this page is one I can explain.</li></ul></div></div></section>
+    <section id="context"><div class="section-label rise"><span class="n">§3</span> Context</div><p class="thesis">Computer Science and Economics at UCL taught me to hold two lenses at once: how systems are built, and why people and markets behave the way they do. It runs from a payroll tool at Cloudflare to a client project with Orange's UX team: I build the thing and reason about its impact.</p></section>
+    <figure class="figure rise"><img src="assets/8C911BC3-FE84-4AC2-B462-EFB439B15FAA_1_105_c.jpeg" alt="Fig 1 · Aerial. Shot by S. Tiwari." loading="lazy"><figcaption>Fig 1 · Aerial. Shot by S. Tiwari.</figcaption></figure>
     <div class="section-label rise"><span class="n">§4</span> Success metrics · what good looks like</div>
-    <section id="metricsLead"><p class="thesis" id="metricsLeadCopy"></p></section>
-    <section class="metrics" id="metricMount"></section>
+    <section id="metricsLead"><p class="thesis">What I'd want someone in my seat to move, and the evidence I've already moved it.</p></section>
+    <section class="metrics" id="metricMount">
+    <div class="metric rise d1 eng">
+      <div class="v" data-to="6" data-prefix="" data-suffix="">6</div>
+      <div class="l">countries live<br>Cloudflare payroll tool</div>
+    </div>
+    <div class="metric rise d2 eng">
+      <div class="v" data-to="10" data-prefix="" data-suffix="h">10h</div>
+      <div class="l">saved a month, per region<br>same tool</div>
+    </div>
+    <div class="metric rise d3 eng">
+      <div class="v" data-to="12" data-prefix="" data-suffix="">12</div>
+      <div class="l">months of payroll back-tested<br>zero mismatches before go-live</div>
+    </div>
+    <div class="metric rise d4 ">
+      <div class="v" data-to="42" data-prefix="" data-suffix="">42</div>
+      <div class="l">dated signals scanned<br>Orange AI-agents research</div>
+    </div>
+    <div class="metric rise d5 ">
+      <div class="v" data-to="9500" data-prefix="" data-suffix="+">9,500+</div>
+      <div class="l">women reached<br>financial-literacy nonprofit</div>
+    </div>
+    <div class="metric rise d1 ">
+      <div class="v" data-to="2" data-prefix="" data-suffix="">2</div>
+      <div class="l">hackathon awards<br>Google & Starling Bank</div>
+    </div></section>
     <div class="section-label rise"><span class="n">§5</span> Shipped · decision log</div>
-    <section id="shipped"><div id="projectMounts"></div></section>
-    <section id="scope"><div class="section-label rise"><span class="n">§6</span> Scope</div><div class="twocol rise" id="scopeMount"></div></section>
+    <section id="shipped"><div id="projectMounts">
+    <section class="ship" id="ship-payroll">
+      <div class="ship-head"><div>
+        <div class="idx">SHIP 01 / 06</div>
+        <h2>Payroll exceptions tool</h2><div class="sub">Cloudflare · Workday reports to the ADP payroll file · built with AI coding agents</div>
+      </div><div class="idx">Jul 2026 – Dec 2026</div></div>
+      <div class="tags"><span class="tag">Cloudflare</span><span class="tag">Internal product</span><span class="tag">Discovery to launch</span><span class="tag">Live in production</span></div>
+      <div class="constraint"><span class="lab">CONSTRAINT ▸</span><span>The tool worked in testing. But a payroll error lands in someone's bank account, and ADP is set up differently in some countries.</span></div>
+      <p class="prompt">Launch everywhere at once, or gate each country on proof?</p>
+      <p class="prompt-hint js-only">// make the call, then see mine</p>
+      <div class="choices">
+        <button class="choice" type="button" data-opt="A" >
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION A</span><span class="txt">Roll out to every region at once, to save the most hours soonest.</span>
+        </button>
+        <button class="choice" type="button" data-opt="B" data-mine="1">
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION B</span><span class="txt">Set a release bar first: back-test against 12 months of real payroll files, and go live country by country only at zero mismatches.</span>
+        </button></div>
+      <button class="skip js-only" type="button">Skip to the decision ▾</button>
+      <div class="reveal">
+        <div class="verdict"><span class="box">✓</span> DECISION LOGGED · the actual call</div>
+        <h3 class="revealHead" data-headline="I shipped B.">I shipped B.</h3>
+        <p>In payroll, one wrong file costs more trust than the tool saves in hours. Setting the bar before go-live made “ready” a number, not a feeling. It went live in six countries across EMEA and Asia-Pacific; the Americas and countries with different ADP configurations were held back, and the operations team still checks the final file. <em>The tool flags; people decide.</em></p>
+        <div class="outcome"><span class="badge win">Live in 6 countries</span><span class="badge ">10 hours a month saved per region</span><span class="badge ">12-month back-test · 0 mismatches</span></div>
+      </div>
+      <button class="built-toggle" type="button" aria-expanded="false">▸ How it's built</button>
+      <div class="built">How it was built: it started with discovery. I shadowed all four members of an internal customer team, logged their tools, time cost and pain points, and ranked the bottlenecks into a prioritised automation roadmap. This was its highest-impact item. I scoped feasibility with engineering, then built a tool that compiles up to 17 Workday reports and flags the manual exceptions for the operations team to approve before the ADP file is sent. Personal data is sanitised so none of it reaches the models, and the tool keeps nothing after a session.</div>
+    </section>
+    <section class="ship" id="ship-orange">
+      <div class="ship-head"><div>
+        <div class="idx">SHIP 02 / 06</div>
+        <h2>Orange: trust in AI agents</h2><div class="sub">UCL consultancy project · Orange Innovation's UX team</div>
+      </div><div class="idx">Oct 2026 – now</div></div>
+      <div class="tags"><span class="tag">Client project</span><span class="tag">UX research</span><span class="tag">AI agents</span><span class="tag">Presented to the CPO</span></div>
+      <div class="constraint"><span class="lab">CONSTRAINT ▸</span><span>Orange's brief spanned three strands: AI-driven communication, trust and safety, and telecoms business models. By the second check-in we had narrowed to one sharp question, and the client told us we had narrowed too quickly.</span></div>
+      <p class="prompt">Defend the sharp question, or widen out again?</p>
+      <p class="prompt-hint js-only">// make the call, then see mine</p>
+      <div class="choices">
+        <button class="choice" type="button" data-opt="A" >
+          <span class="yours">your call</span><span class="hers">We chose this</span>
+          <span class="opt">OPTION A</span><span class="txt">Defend it: a narrow question makes for a deeper report.</span>
+        </button>
+        <button class="choice" type="button" data-opt="B" data-mine="1">
+          <span class="yours">your call</span><span class="hers">We chose this</span>
+          <span class="opt">OPTION B</span><span class="txt">Widen again: map customer needs across all three strands first, then narrow with the client.</span>
+        </button></div>
+      <button class="skip js-only" type="button">Skip to the decision ▾</button>
+      <div class="reveal">
+        <div class="verdict"><span class="box">✓</span> DECISION LOGGED · the actual call</div>
+        <h3 class="revealHead" data-headline="We went with B.">We went with B.</h3>
+        <p>The client knows its context better than our desk research does. Widening first meant the shortlist of needs would come from evidence across all three strands, not from our first guess. It led to the current direction: how people will trust <em>AI agents that call, message and act for them</em>, and what role that opens for Orange, with families as the first focus. We have since presented our findings to Orange's Chief Product Officer.</p>
+        <div class="outcome"><span class="badge win">Presented to Orange's CPO</span><span class="badge ">42 dated signals</span><span class="badge ">Double Diamond</span></div>
+      </div>
+      <button class="built-toggle" type="button" aria-expanded="false">▸ How it's built</button>
+      <div class="built">How it's run: desk research, with client check-ins with Orange Innovation's UX Director and two design leads, structured with the Double Diamond. My work: a register of 42 dated signals on AI in communication, with three focus options scored against written rules drawn from the client's priorities; the team's scenario of a customer sending an AI agent to query an unexpected mobile bill, mapping each point where the agent must pause for the customer to approve, decline or take over; and an assessment of six business-model scenarios for Orange as agents mediate customer contact.</div>
+    </section>
+    <section class="ship" id="ship-gemma">
+      <div class="ship-head"><div>
+        <div class="idx">SHIP 03 / 06</div>
+        <h2>Gemma</h2><div class="sub">AI tutor that coaches students towards an answer · Gemini API · Cloud TTS</div>
+      </div><div class="idx">Mar 2026</div></div>
+      <div class="tags"><span class="tag">PM</span><span class="tag">Gemini API</span><span class="tag">Multimodal</span><span class="tag">Four-person team</span></div>
+      <div class="constraint"><span class="lab">CONSTRAINT ▸</span><span>Hour 20 of 24. Judges score in four hours. The build is stable but plain.</span></div>
+      <p class="prompt">Do you polish the live demo, or ship multimodal whiteboard input?</p>
+      <p class="prompt-hint js-only">// make the call, then see mine</p>
+      <div class="choices">
+        <button class="choice" type="button" data-opt="A" >
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION A</span><span class="txt">Polish the demo: safe, clean, judged well on presentation.</span>
+        </button>
+        <button class="choice" type="button" data-opt="B" data-mine="1">
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION B</span><span class="txt">Ship multimodal whiteboard: riskier, but a real differentiator.</span>
+        </button></div>
+      <button class="skip js-only" type="button">Skip to the decision ▾</button>
+      <div class="reveal">
+        <div class="verdict"><span class="box">✓</span> DECISION LOGGED · the actual call</div>
+        <h3 class="revealHead" data-headline="I shipped B.">I shipped B.</h3>
+        <p>“Best Use of Gemini” is judged on <em>how deeply you use the API</em>, not demo gloss. Multimodal input (text, image, whiteboard) was the one thing a polished-but-shallow build couldn't fake. I bet the four hours on differentiation over safety, and briefed the pitch to lead with it.</p>
+        <div class="outcome"><span class="badge win">Google's Best Use of Gemini</span><span class="badge ">PM on a four-person team</span></div>
+      </div>
+      <button class="built-toggle" type="button" aria-expanded="false">▸ How it's built</button>
+      <div class="built">How it's built: a multimodal input pipeline (text, image, whiteboard) into the Gemini API, Google Cloud TTS for audio, and a persistent session store so a learner's progress carries across sessions.</div>
+    </section>
+    <section class="ship" id="ship-splitstar">
+      <div class="ship-head"><div>
+        <div class="idx">SHIP 04 / 06</div>
+        <h2>SplitStar</h2><div class="sub">Mobile-first expense-splitting app · Next.js · TypeScript · Supabase</div>
+      </div><div class="idx">Oct 2025</div></div>
+      <div class="tags"><span class="tag">Fintech</span><span class="tag">Product</span><span class="tag">Five-person team</span><span class="tag">48 hours</span></div>
+      <div class="constraint"><span class="lab">CONSTRAINT ▸</span><span>The brief was to gamify expense-splitting. We went deep on the splitting engine and looked back at the brief too late: bolting real gamification on now would be rushed and sloppy.</span></div>
+      <p class="prompt">Cram gamification in before the buzzer, or reframe it?</p>
+      <p class="prompt-hint js-only">// make the call, then see mine</p>
+      <div class="choices">
+        <button class="choice" type="button" data-opt="A" >
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION A</span><span class="txt">Force the gamification features in now: it literally matches the brief.</span>
+        </button>
+        <button class="choice" type="button" data-opt="B" data-mine="1">
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION B</span><span class="txt">Don't ship it half-baked. Reframe gamification as a loyalty feature, and back the rest with a phased go-to-market plan.</span>
+        </button></div>
+      <button class="skip js-only" type="button">Skip to the decision ▾</button>
+      <div class="reveal">
+        <div class="verdict"><span class="box">✓</span> DECISION LOGGED · the actual call</div>
+        <h3 class="revealHead" data-headline="I shipped B.">I shipped B.</h3>
+        <p>A half-baked feature reads worse than a deliberate one. I reframed gamification as a <em>loyal-user retention layer</em> (modelled on Beli) and turned the gap into a phased rollout showing exactly what ships and when. A scope miss became a product-maturity story.</p>
+        <div class="outcome"><span class="badge win">Overall Winner · £1,000</span><span class="badge ">Starling Bank Prize</span><span class="badge ">Demoed live to Starling engineers</span></div>
+      </div>
+      <button class="built-toggle" type="button" aria-expanded="false">▸ How it's built</button>
+      <div class="built">How it's built: Next.js and TypeScript on Supabase, settlement logic, a real-time leaderboard and a mascot-led nudge system. I designed the rewards economy: paying on time earns points redeemable for vouchers, cashback and fractional stocks, designed so it could fund itself.</div>
+    </section>
+    <section class="ship" id="ship-pitchswitch">
+      <div class="ship-head"><div>
+        <div class="idx">SHIP 05 / 06</div>
+        <h2>PitchSwitch</h2><div class="sub">Anticipatory World Cup match-switching · IBM Granite · Docling · Streamlit</div>
+      </div><div class="idx">Jun 2026</div></div>
+      <div class="tags"><span class="tag">Applied AI</span><span class="tag">IBM Granite</span><span class="tag">ML + product</span><span class="tag">Live demo</span></div>
+      <div class="constraint"><span class="lab">CONSTRAINT ▸</span><span>The whole promise is switching you to the action <em>before</em> the goal. But the AI narration (Granite) adds latency, and if the cut waits on the model, you miss the exact moment the product exists to catch.</span></div>
+      <p class="prompt">Do you let the LLM drive the switch, or keep it out of the critical path?</p>
+      <p class="prompt-hint js-only">// make the call, then see mine</p>
+      <div class="choices">
+        <button class="choice" type="button" data-opt="A" >
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION A</span><span class="txt">One clean AI pipeline: Granite both picks the switch and narrates it.</span>
+        </button>
+        <button class="choice" type="button" data-opt="B" data-mine="1">
+          <span class="yours">your call</span><span class="hers">I chose this</span>
+          <span class="opt">OPTION B</span><span class="txt">Decide the switch deterministically from the danger differential; Granite only writes the call.</span>
+        </button></div>
+      <button class="skip js-only" type="button">Skip to the decision ▾</button>
+      <div class="reveal">
+        <div class="verdict"><span class="box">✓</span> DECISION LOGGED · the actual call</div>
+        <h3 class="revealHead" data-headline="I shipped B.">I shipped B.</h3>
+        <p>The product's entire value is <em>anticipation</em>: a switch blocked on model latency defeats the point. So the cut is deterministic (a rolling 90-second danger window and its time derivative), instant and explainable on screen, and Granite is used where it's actually additive: the spoken call, grounded by Docling. <em>Granite writes the call, it doesn't pick it.</em> On the test matches it flagged goals about 71 seconds early on average.</p>
+        <div class="outcome"><span class="badge win">~71s average lead time on test matches</span><span class="badge ">IBM Granite · Docling · Watson TTS</span><span class="badge ">github.com/snig-17/pitchswitch</span></div>
+      </div>
+      <button class="built-toggle" type="button" aria-expanded="false">▸ How it's built</button>
+      <div class="built">How it's built: Metrica 25fps player tracking and StatsBomb events feed a per-match danger score and its <em>rising-danger derivative</em>; a deterministic switch schedule fires off the danger differential; IBM Granite writes each switch call, grounded by Docling in team primers and the Laws of the Game; IBM Watson Text to Speech voices it; Streamlit renders the live feed on an HTML5 canvas.</div>
+    </section>
+    <section class="ship" id="ship-triage-queue">
+      <div class="ship-head"><div>
+        <div class="idx">SHIP 06 / 06</div>
+        <h2>Triage Queue</h2><div class="sub">AI feedback triage · Cloudflare Workers AI · Llama 3.1</div>
+      </div><div class="idx">Feb 2026</div></div>
+      <div class="tags"><span class="tag">Self-directed</span><span class="tag">Cloudflare stack</span><span class="tag">LLM pipeline</span><span class="tag">UX teardown</span></div>
+      <div class="constraint"><span class="lab">BRIEF ▸</span><span>Built to learn Cloudflare's developer platform before my internship, on Cloudflare's own stack: a tool that scores incoming customer feedback with AI and ranks it into a priority queue, tried across several interfaces to see which one people actually want, plus three developer-platform friction points, each with a suggested fix.</span></div>
+      <div class="finding">
+        <div class="lab"><span class="box">✓</span> FINDING · what I took away</div>
+        <h3>Use AI with intention.</h3>
+        <p>A chatbot is too easy to reach for: the sharper question is whether AI is needed <em>at all</em>. People triaging feedback don't want a conversation; they want the <em>whole queue at a glance with what's urgent surfaced</em>. AI earns its place in the sorting and prioritisation, not the interface.</p>
+        <div class="outcome"><span class="badge win">Three platform friction points, with fixes</span><span class="badge ">Cloudflare Workers AI · Llama 3.1</span><span class="badge ">github.com/snig-17/triage-queue</span></div>
+      </div>
+      <button class="built-toggle" type="button" aria-expanded="false">▸ How it's built</button>
+      <div class="built">How it's built: an async LLM pipeline on Cloudflare Workers AI, Workflows and D1 that scores ingested feedback for sentiment, severity (1 to 5) and business risk (1 to 5) and combines them into a priority, with prompt engineering to make Llama 3.1 emit reliable structured output. Three tables (feedback, analysis, overrides) back a human-in-the-loop layer: a product manager can approve, reject or rerun any analysis, with a full audit trail. Tried across multiple employee interfaces (dashboard, chatbot).</div>
+    </section></div></section>
+    <section id="scope"><div class="section-label rise"><span class="n">§6</span> Scope</div><div class="twocol rise"><div class="speccol pos"><h3>In scope</h3><ul class="speclist pos"><li>2027 graduate roles in product management and product ownership, especially applied AI and consumer products.</li><li>Teams where I can <em>own product decisions</em> and work closely with design and engineering.</li><li>London, or open to relocation.</li></ul></div><div class="speccol neg"><h3>Out of scope</h3><ul class="speclist neg"><li>Roles with no product ownership or spec-to-ship autonomy.</li><li>Pure research positions with no shipping.</li></ul></div></div></section>
     <div class="section-label rise"><span class="n">§7</span> Changelog</div>
-    <section class="changelog" id="changelogMount"></section>
+    <section class="changelog" id="changelogMount">
+    <div class="rel">
+      <div class="ver">v2026.4<br><span style="color:var(--faint)">Oct 2026 – now</span></div>
+      <div><h4>Orange Innovation, UX team</h4><div class="role">Student Consultant · UCL Knowledge Economy Consultancy Project · London</div><div class="note">Team of four researching how people will trust AI agents that act for them, and what role that opens for Orange. Built a 42-signal horizon scan, own the team's AI-agent billing scenario, and presented findings to Orange's Chief Product Officer.</div></div>
+    </div>
+    <div class="rel">
+      <div class="ver">v2026.3<br><span style="color:var(--faint)">Jul 2026 – Dec 2026</span></div>
+      <div><h4>Cloudflare</h4><div class="role">AI Innovations Intern · London</div><div class="note">Shadowed an internal customer team to build a prioritised automation roadmap (7+ hours a week), then shipped a payroll tool now live in six countries, saving 10 hours a month per region. As EMEA representative on a three-region team, wrote the product requirements for a global onboarding dashboard. Extended part time through December.</div></div>
+    </div>
+    <div class="rel">
+      <div class="ver">v2026.2<br><span style="color:var(--faint)">Jun 2026 – Jul 2026</span></div>
+      <div><h4>The Ditchley Foundation</h4><div class="role">Quantitative Research Intern · Oxford, UK</div><div class="note">Shipped Connector Insights, the dashboard the Networks team adopted for deciding who to engage next, on a Python and Cypher pipeline over Neo4j. Recommended simple coverage metrics over PageRank so users could see why each contact was suggested.</div></div>
+    </div>
+    <div class="rel">
+      <div class="ver">v2025.2<br><span style="color:var(--faint)">Apr 2025</span></div>
+      <div><h4>EY-Parthenon</h4><div class="role">Transaction Strategy & Execution Intern · Bangalore</div><div class="note">Buy-side technology due diligence case study on a cloud HR software company; built a four-part assessment framework and presented it to senior management. EY NextGen UK Finalist 2025.</div></div>
+    </div>
+    <div class="rel">
+      <div class="ver">v2024.1<br><span style="color:var(--faint)">Aug 2022 – May 2024</span></div>
+      <div><h4>Ladki Padhao</h4><div class="role">Head of Design & Scaling · Bangalore</div><div class="note">Financial-literacy nonprofit for women: scaled from a local pilot to 9,500+ beneficiaries across 12 states, led a 19-country volunteer network and secured INR 800,000+. Diana Award (organisation).</div></div>
+    </div>
+    <div class="rel">
+      <div class="ver">edu<br><span style="color:var(--faint)">Sep 2024 – May 2027</span></div>
+      <div><h4>University College London</h4><div class="role">BASc Computer Science (major), Economics (minor) · London</div><div class="note">Predicted First Class Honours. First Class average in Years 1 and 2, including 98% in Logic, Computation & Language Theory.</div></div>
+    </div></section>
     <div class="section-label rise"><span class="n">§8</span> Roadmap</div>
-    <section id="roadmap"><p class="roadmap" id="roadmapCopy"></p></section>
+    <section id="roadmap"><p class="roadmap">Next: a 2027 graduate product role where I can <em>own decisions from user research to launch</em>. Until then: finishing at Cloudflare in December, the Orange project, and graduating from UCL in May 2027.</p></section>
+    <figure class="figure rise"><img src="assets/D213B68B-B8D2-4269-AA4F-341FA1EFDCC3_1_105_c.jpeg" alt="Fig 2 · Coastline. Shot by S. Tiwari." loading="lazy"><figcaption>Fig 2 · Coastline. Shot by S. Tiwari.</figcaption></figure>
     <div class="section-label rise"><span class="n">§9</span> Open questions</div>
-    <section id="openq"><ul class="openq" id="openqMount"></ul></section>
+    <section id="openq"><ul class="openq"><li><span class="q">Q1</span><span>Where does AI genuinely <em>earn</em> its place in a product, and where is a chatbot just the easy answer? (Working thesis from Triage Queue.)</span></li><li><span class="q">Q2</span><span>When an AI agent acts for someone, which steps should it always hand back to the person? (Working question from the Orange project.)</span></li><li><span class="q">Q3</span><span>How do you keep product judgement sharp at production scale, not just at hackathon speed?</span></li></ul></section>
     <div class="section-label rise"><span class="n">§10</span> Appendix</div>
-    <section class="appendix" id="appendixMount"></section>
-  </main>
+    <section class="appendix" id="appendixMount"><a href="https://www.linkedin.com/in/snigdha-tiwari-0b6227251/" target="_blank" rel="noopener">in/snigdha-tiwari</a><a href="https://github.com/snig-17" target="_blank" rel="noopener">@snig-17</a><a href="mailto:snigdha.tiwari.24@ucl.ac.uk">snigdha.tiwari.24@ucl.ac.uk</a></section>
+  <!-- /BUILD:MAIN --></main>
   <script type="module" src="prd.js"></script>
   <script type="module" src="animations.js"></script>
   <script type="module" src="fx.js"></script>

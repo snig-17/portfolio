@@ -26,9 +26,10 @@ of a real PRD:
 
 - **HTML5** — single-page semantic document (`index.html`)
 - **CSS3** — editorial layout, light/dark theme toggle (`prd.css`)
-- **JavaScript (ES modules)** — content rendered from a data model at runtime; no build step
-  - `prd.data.js` — the content model (copy, metrics, projects, changelog, figures)
-  - `prd.js` — renders each section from the data
+- **JavaScript (ES modules)**: content is pre-rendered from a data model into `index.html`, so the page reads in full without JavaScript
+  - `prd.data.js`: the content model (copy, metrics, projects, changelog, figures, links)
+  - `render.js` + `build.mjs`: turn the data into HTML. After editing `prd.data.js`, run `node build.mjs` and commit `index.html`
+  - `prd.js`: behaviour only (theme, decision polls, toggles, counters)
   - `animations.js`, `fx.js` — scroll animations and effects
 - **Framer Motion** — bundled locally (`assets/framer-motion.dom.js`)
 - **Google Fonts** — Bricolage Grotesque, Newsreader, JetBrains Mono
